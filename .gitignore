@@ -1,0 +1,8 @@
+﻿node_modules/
+__pycache__/
+*.pyc
+*.log
+.env
+setup_*.py
+update_*.py
+patch_*.py
